@@ -2,7 +2,7 @@
   <img src="https://github.com/demartini/demartini/blob/master/code.gif">
 </p>
  
-<h1 align="center">Hello, techies!👋 I'm Indrayani Bhujade</h1>
+<h1 align="center">Hello, Techies!👋 I'm Indrayani Bhujade</h1>
 <h3 align="center">A passionate AI/ML developer and tech enthusiast who believe in using technology to solve real-world problems and improve lives.</h3>
 
 - 🔭 I'm currently working on 🧪 Experimenting with end-to-end ML pipelines and
